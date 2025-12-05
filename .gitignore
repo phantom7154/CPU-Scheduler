@@ -1,38 +1,69 @@
-# Prerequisites
-*.d
+# ==============================================
+# Global ignores (OS junk)
+# ==============================================
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# ==============================================
+# Node.js (backend)
+# ==============================================
+backend/node_modules/
+backend/package-lock.json
+backend/npm-debug.log
+backend/yarn-debug.log*
+backend/yarn-error.log*
+backend/.env
 
-# Precompiled Headers
-*.gch
-*.pch
+# Ignore compiled C++ executable
+backend/scheduler.exe
+backend/scheduler
+backend/*.out
+backend/*.o
+backend/*.obj
+backend/input*.txt
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# ==============================================
+# React (frontend)
+# ==============================================
+frontend/node_modules/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
 
-# Fortran module files
-*.mod
-*.smod
+# Build output
+frontend/build/
+frontend/dist/
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
+# Lock files (optional but recommended)
+frontend/package-lock.json
+frontend/yarn.lock
 
-# Executables
-*.exe
-*.out
-*.app
+# ==============================================
+# IDE / Editors
+# ==============================================
+.vscode/
+.idea/
+*.swp
+*.swo
 
-.vscode
-CPU-Scheduling-Algorithms.layout
-CPU-Scheduling-Algorithms.depend
-input.txt
-main
+# ==============================================
+# Logs
+# ==============================================
+*.log
+logs/
+npm-debug.log*
+
+# ==============================================
+# Misc backup files
+# ==============================================
+*.tmp
+*.temp
+*.bak
+*.old
+
+# ==============================================
+# Git itself
+# ==============================================
+.gitignore
